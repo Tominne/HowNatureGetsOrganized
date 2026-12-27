@@ -33,14 +33,19 @@ function Quiz() {
 
 export default function App() {
   return <>
-    <header><strong>🌱 Nature's Hidden Order</strong><nav aria-label="Main navigation"><a href="#levels">Levels</a><a href="#connections">Connections</a><a href="#quiz">Quiz</a></nav></header>
-    <div className="hero"><div className="eyebrow">Explore the living world</div><h1>Nature has a hidden order.</h1><p>From one tiny organism to the whole planet, discover how life fits together in amazing layers.</p><a className="button" href="#levels">Start exploring ↓</a></div>
+    <header><strong>🌱 Organise Like an Ecosystem</strong><nav aria-label="Main navigation"><a href="#levels">Levels</a><a href="#connections">Connections</a><a href="#quiz">Quiz</a></nav></header>
+    <div className="hero"><div className="eyebrow">We are not here to tell people they should organise a certain way, but to encourage them to see their existing forms of organisation for what they are: not inevitable, but constructed; not fixed, but open to reinvention.</div><h1> “Whenever you come up against a problem that feels insurmountable, you can be sure nature has come up against that same problem and solved it in a way more elegant than you could ever imagine”</h1><p>From one tiny organism to the whole planet, discover how life fits together in amazing layers.</p><a className="button" href="#levels">Start exploring ↓</a></div>
     <main>
       <section id="levels"><h2>🌎 The five levels of nature</h2><p className="intro">Ecologists study nature at different scales. Explore each level below, starting small and zooming out. Select “Learn more” to reveal an example.</p><div className="grid">{levels.map((level, index) => <LevelCard key={level.title} level={level} index={index} />)}</div></section>
       <section id="connections"><h2>🔗 How it all connects</h2><p>Each level builds on the one before it. A single living thing belongs to a population; populations interact in communities; communities interact with their environment in ecosystems.</p><div className="flow">Organism → Population → Community → Ecosystem → Biosphere</div></section>
       <section id="quiz"><Quiz /></section>
-      <section className="sources"><h2>📚 Learn more</h2><p>Explore the science behind ecological organisation:</p><ul><li><a href="https://flexbooks.ck12.org/cbook/ck-12-middle-school-life-science-2.0/section/12.2/primary/lesson/levels-of-ecological-organization-ms-ls/" target="_blank" rel="noopener noreferrer">CK-12: Ecological Organization</a></li><li><a href="https://openstax.org/books/biology-2e/pages/44-1-the-scope-of-ecology" target="_blank" rel="noopener noreferrer">OpenStax: The Scope of Ecology</a></li></ul></section>
+      <section className="sources"><h2>📚Ka mau tonu nga taonga tapu o nga matua tupuna
+ | “Bring to light the achievements of your
+ancestors, gifts handed down through the
+generations to be handed on to the descendants
+yet unborn.”
+Dr Hēnare Tūwhāngai</h2><p>INDIGENOUS MĀORI KNOWLEDGE AND PERSPECTIVES OF ECOSYSTEMS:</p><ul><li><a href="https://www.landcareresearch.co.nz/assets/Discover-Our-Research/Environment/Sustainable-society-policy/VMO/Indigenous_Maori_knowledge_perspectives_ecosystems.pdf" target="_blank" rel="noopener noreferrer">CK-12: Ecological Organization</a></li><li><a href="https://openstax.org/books/biology-2e/pages/44-1-the-scope-of-ecology" target="_blank" rel="noopener noreferrer">OpenStax: The Scope of Ecology</a></li></ul></section>
     </main>
-    <footer>🌿 Nature's Hidden Order · Learn, explore, protect.</footer>
+    <footer>🌿 How Nature Organises · Learn, explore, protect.</footer>
   </>
 }
