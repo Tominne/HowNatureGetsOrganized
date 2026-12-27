@@ -1,2 +1,5 @@
 import { defineConfig } from 'vite'
-export default defineConfig({ base: '/nature-website/' })
+
+export default defineConfig({
+  base: '/HowNatureGetsOrganized/'
+})
